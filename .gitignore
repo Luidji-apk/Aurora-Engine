@@ -1,0 +1,13 @@
+*.gguf
+bin/
+aurora
+aurora-chat
+adaptive_engine
+gen_hybrid
+inspect_gguf
+profile
+read_meta
+test_local
+truth_test
+__pycache__/
+.DS_Store
